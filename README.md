@@ -25,7 +25,10 @@ ROS2 Humble 下的 JoyCon + xArm + 双目相机 + episode 录制流水线。
 
 
 ## Demo展示
-<video src="demos/videos/lerobot_episode_1.mp4" controls width="700"></video>
+
+
+https://github.com/user-attachments/assets/6346a762-0956-43e7-85f9-8a2611469504
+
 
 ## 目录结构
 
