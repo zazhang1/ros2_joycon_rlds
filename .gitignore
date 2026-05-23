@@ -39,3 +39,7 @@ log/
 out.txt
 111.zip
 demos/lerobot_episode_1.npz
+
+*.mp4
+!demos/videos/
+!demos/videos/lerobot_episode_1.mp4
