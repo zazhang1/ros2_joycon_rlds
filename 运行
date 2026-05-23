@@ -1,0 +1,16 @@
+source ~/miniconda3/etc/profile.d/conda.sh
+conda --version
+cd /data/ros2_joycon_rlds
+conda activate /data/ros2_joycon_rlds/.conda/envs/ros2joy
+export PYTHONNOUSERSITE=1
+source /opt/ros/humble/setup.bash
+colcon build --packages-select xarm_sys
+source /data/ros2_joycon_rlds/install/setup.bash
+
+ros2 launch xarm_sys_ros2 xarm_joycon_rlds.launch.py \
+  xarm_ip:=192.168.1.233 \
+  control_real:=true \
+  cam1_index:=0 \
+  cam2_index:=2 \
+  save_dir:=/data/ros2_joycon_rlds/demos \
+  save_format:=npz
