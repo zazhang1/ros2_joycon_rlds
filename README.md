@@ -23,6 +23,10 @@ ROS2 Humble 下的 JoyCon + xArm + 双目相机 + episode 录制流水线。
   - 保存为 `npz` 或 `rlds` 格式
   - 可选桌面录屏（`ffmpeg`）
 
+
+## Demo展示
+<video src="demos/videos/lerobot_episode_1.mp4" controls width="700"></video>
+
 ## 目录结构
 
 ```text
